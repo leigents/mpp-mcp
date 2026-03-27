@@ -1,0 +1,8 @@
+src/
+e2e-test.mjs
+e2e-server.mjs
+*.ts
+tsconfig.json
+vitest.config.*
+*.test.ts
+.DS_Store

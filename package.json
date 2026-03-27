@@ -1,0 +1,72 @@
+{
+  "name": "@mpp/mcp",
+  "version": "0.1.0",
+  "description": "Turn your MCP server tools into paid endpoints using the Machine Payments Protocol",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./methods/tempo": {
+      "import": "./dist/methods/tempo.js",
+      "types": "./dist/methods/tempo.d.ts"
+    },
+    "./methods/stripe": {
+      "import": "./dist/methods/stripe.js",
+      "types": "./dist/methods/stripe.d.ts"
+    },
+    "./adapters/stdio": {
+      "import": "./dist/adapters/stdio.js",
+      "types": "./dist/adapters/stdio.d.ts"
+    },
+    "./adapters/http": {
+      "import": "./dist/adapters/http.js",
+      "types": "./dist/adapters/http.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest",
+    "lint": "eslint src --ext .ts",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@modelcontextprotocol/sdk": ">=1.0.0",
+    "mppx": ">=1.0.0",
+    "zod": ">=3.0.0"
+  },
+  "dependencies": {
+    "viem": "^2.21.0",
+    "zod": ">=3.0.0"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "@types/node": "^22.0.0",
+    "mppx": "^0.4.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.9"
+  },
+  "keywords": [
+    "mcp",
+    "machine-payments-protocol",
+    "mpp",
+    "tempo",
+    "agentic",
+    "ai-agent",
+    "paid-api",
+    "monetization"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/leigents/mpp-mcp"
+  },
+  "author": "clei <clei@mpp-toolkit.dev>",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
