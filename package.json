@@ -1,5 +1,5 @@
 {
-  "name": "@mpp/mcp",
+  "name": "@leigents/mcp",
   "version": "0.1.0",
   "description": "Turn your MCP server tools into paid endpoints using the Machine Payments Protocol",
   "license": "MIT",
